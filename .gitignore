@@ -1,0 +1,11 @@
+﻿# Claves privadas y certificados
+*id_ed25519*
+*id_rsa*
+*.pem
+*.key
+*.ppk
+
+# Archivos locales temporales
+.DS_Store
+Thumbs.db
+*.bak

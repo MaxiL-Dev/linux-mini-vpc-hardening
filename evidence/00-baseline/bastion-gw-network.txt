@@ -1,0 +1,27 @@
+﻿lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             10.10.0.35/28 fe80::20c:29ff:fe1b:180b/64 
+ens34            UP             10.10.0.1/27 fe80::20c:29ff:fe1b:1815/64 
+===
+default via 10.10.0.34 dev ens33 proto static 
+10.10.0.0/27 dev ens34 proto kernel scope link src 10.10.0.1 
+10.10.0.32/28 dev ens33 proto kernel scope link src 10.10.0.35 
+===
+table inet filter {
+	chain input {
+		type filter hook input priority filter; policy accept;
+	}
+
+	chain forward {
+		type filter hook forward priority filter; policy accept;
+	}
+
+	chain output {
+		type filter hook output priority filter; policy accept;
+	}
+}
+table ip nat {
+	chain postrouting {
+		type nat hook postrouting priority srcnat; policy accept;
+		ip saddr 10.10.0.0/27 oifname "ens33" masquerade
+	}
+}
