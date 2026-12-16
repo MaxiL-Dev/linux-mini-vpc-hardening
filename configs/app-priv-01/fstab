@@ -1,0 +1,17 @@
+﻿
+#
+# /etc/fstab
+# Created by anaconda on Wed Dec 16 03:43:10 2026
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk/'.
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info.
+#
+# After editing this file, run 'systemctl daemon-reload' to update systemd
+# units generated from this file.
+#
+/dev/mapper/rlm_app--priv--01-root /                       xfs     defaults        0 0
+UUID=70bc2caf-966f-485b-a3de-85a3671ce0c2 /boot                   xfs     defaults        0 0
+UUID=8C9E-64E4          /boot/efi               vfat    umask=0077,shortname=winnt 0 2
+/dev/mapper/rlm_app--priv--01-swap none                    swap    defaults        0 0
+UUID=553773fd-ead1-48dc-937f-d8f1c29b3d49 /srv/app-data xfs defaults 0 0
+UUID=e8fbe57a-5924-47b3-9e88-966e56efcd52 /var/log/journal xfs defaults 0 0
