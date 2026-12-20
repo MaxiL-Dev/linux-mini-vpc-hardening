@@ -1,0 +1,26 @@
+[Unit]
+Description=Internal Ops API Service (Hardened Mini-VPC Workload)
+After=network.target local-fs.target
+RequiresMountsFor=/srv/app-data
+
+[Service]
+Type=simple
+User=svc-opsapi
+Group=svc-opsapi
+UMask=0027
+ExecStart=/usr/bin/python3 /usr/local/bin/ops-api.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+# Sandboxing de systemd
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/app-data/runtime
+
+[Install]
+WantedBy=multi-user.target
+

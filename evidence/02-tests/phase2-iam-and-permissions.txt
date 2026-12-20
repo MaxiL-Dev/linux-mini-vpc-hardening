@@ -1,0 +1,87 @@
+uid=1000(maziadmin) gid=1000(maziadmin) groups=1000(maziadmin),10(wheel),1001(ops-team)
+uid=1001(deploy) gid=1003(deploy) groups=1003(deploy),1001(ops-team)
+uid=1002(auditor01) gid=1004(auditor01) groups=1004(auditor01),1002(auditors)
+uid=997(svc-opsapi) gid=996(svc-opsapi) groups=996(svc-opsapi)
+/etc/sudoers: parsed OK
+/etc/sudoers.d/deploy-opsapi: parsed OK
+Matching Defaults entries for deploy on app-priv-01:
+    !visiblepw, always_set_home, match_group_by_gid, always_query_group_plugin, env_reset, env_keep="COLORS
+    DISPLAY HOSTNAME HISTSIZE KDEDIR LS_COLORS", env_keep+="MAIL PS1 PS2 QTDIR USERNAME LANG LC_ADDRESS
+    LC_CTYPE", env_keep+="LC_COLLATE LC_IDENTIFICATION LC_MEASUREMENT LC_MESSAGES", env_keep+="LC_MONETARY
+    LC_NAME LC_NUMERIC LC_PAPER LC_TELEPHONE", env_keep+="LC_TIME LC_ALL LANGUAGE LINGUAS _XKB_CHARSET
+    XAUTHORITY", secure_path=/sbin\:/bin\:/usr/sbin\:/usr/bin, use_pty, logfile=/var/log/sudo-deploy.log
+
+User deploy may run the following commands on app-priv-01:
+    (root) NOPASSWD: /usr/bin/systemctl restart ops-api.service, /usr/bin/systemctl reload ops-api.service,
+        /usr/bin/systemctl status ops-api.service, /usr/bin/journalctl -u ops-api.service*
+drwxr-x---+ 5 root       ops-team 49 Dec 20 17:58 /srv/app-data
+drwxr-x---+ 2 root       ops-team 22 Dec 20 18:03 /srv/app-data/config
+-rw-r-----+ 1 root       ops-team 62 Dec 20 18:03 /srv/app-data/config/app.conf
+drwxrws---+ 2 svc-opsapi ops-team 25 Dec 20 19:12 /srv/app-data/runtime
+drwxrws--T+ 2 root       ops-team  6 Dec 20 18:45 /srv/app-data/shared
+# file: /srv/app-data
+# owner: root
+# group: ops-team
+user::rwx
+user:svc-opsapi:r-x
+user:auditor01:r-x
+group::r-x
+mask::r-x
+other::---
+
+# file: /srv/app-data/config
+# owner: root
+# group: ops-team
+user::rwx
+user:svc-opsapi:r-x
+user:auditor01:r-x
+group::r-x
+mask::r-x
+other::---
+
+# file: /srv/app-data/runtime
+# owner: svc-opsapi
+# group: ops-team
+# flags: -s-
+user::rwx
+user:auditor01:r-x
+group::rwx
+mask::rwx
+other::---
+default:user::rwx
+default:user:auditor01:r--
+default:group::rwx
+default:group:ops-team:rwx
+default:mask::rwx
+default:other::---
+
+# file: /srv/app-data/shared
+# owner: root
+# group: ops-team
+# flags: -st
+user::rwx
+user:auditor01:r-x
+group::rwx
+mask::rwx
+other::---
+default:user::rwx
+default:user:auditor01:r--
+default:group::rwx
+default:group:ops-team:rwx
+default:mask::rwx
+default:other::---
+
+# file: /srv/app-data/config/app.conf
+# owner: root
+# group: ops-team
+user::rw-
+user:svc-opsapi:r--
+user:auditor01:r--
+group::r--
+mask::r--
+other::---
+
+----i----------------- /srv/app-data/config/app.conf
+sudo: a password is required
+touch: cannot touch '/srv/app-data/shared/test-audit.txt': Permission denied
+sh: line 1: /srv/app-data/config/app.conf: Operation not permitted

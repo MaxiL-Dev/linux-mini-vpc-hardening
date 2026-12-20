@@ -1,0 +1,33 @@
+● ops-api.service - Internal Ops API Service (Hardened Mini-VPC Workload)
+     Loaded: loaded (/etc/systemd/system/ops-api.service; enabled; preset: disabled)
+    Drop-In: /etc/systemd/system/ops-api.service.d
+             └─override.conf
+     Active: active (running) since Sun 2026-12-20 19:32:27 -03; 34min ago
+   Main PID: 6905 (python3)
+      Tasks: 1 (limit: 10422)
+     Memory: 9.0M (max: 256.0M available: 246.9M peak: 10.9M)
+        CPU: 1.086s
+     CGroup: /system.slice/ops-api.service
+             └─6905 /usr/bin/python3 /usr/local/bin/ops-api.py
+
+Dec 20 19:32:27 app-priv-01 systemd[1]: Started Internal Ops API Service (Hardened Mini-VPC Workload).
+Dec 20 19:32:27 app-priv-01 python3[6905]: [ops-api] Iniciando (hardened-lab-priv) en 127.0.0.1:8080 como UID=997
+Dec 20 19:50:07 app-priv-01 python3[6905]: [ops-api] 127.0.0.1 - "GET /health HTTP/1.1" 200 -
+Dec 20 19:51:10 app-priv-01 python3[6905]: [ops-api] 127.0.0.1 - "GET /health HTTP/1.1" 200 -
+Dec 20 19:55:07 app-priv-01 python3[6905]: [ops-api] 127.0.0.1 - "GET /health HTTP/1.1" 200 -
+Dec 20 20:00:07 app-priv-01 python3[6905]: [ops-api] 127.0.0.1 - "GET /health HTTP/1.1" 200 -
+Dec 20 20:06:01 app-priv-01 python3[6905]: [ops-api] 127.0.0.1 - "GET /health HTTP/1.1" 200 -
+CPUQuotaPerSecUSec=500ms
+MemoryMax=268435456
+tcp   LISTEN 0      5          127.0.0.1:8080      0.0.0.0:*    users:(("python3",pid=6905,fd=3))
+{"status": "ok", "service": "ops-api", "uid": 997, "timestamp": "2026-12-20T23:06:44.962860+00:00"}
+Sun 2026-12-20 20:10:00 -03 3min 15s left Sun 2026-12-20 20:06:00 -03 44s ago      ops-healthcheck.timer        ops-healthcheck.service
+Mon 2026-12-21 06:41:50 -03 10h left      -                           -            dnf-automatic.timer          dnf-automatic.service
+Dec 20 20:00:07 app-priv-01 systemd[1]: Starting Healthcheck puntual para ops-api.service...
+Dec 20 20:00:07 app-priv-01 ops-healthcheck.sh[7351]: ops-healthcheck OK: {"status": "ok", "service": "ops-api", "uid": 997, "timestamp": "2026-12-20T23:00:07.558894+00:00"}
+Dec 20 20:00:07 app-priv-01 systemd[1]: ops-healthcheck.service: Deactivated successfully.
+Dec 20 20:00:07 app-priv-01 systemd[1]: Finished Healthcheck puntual para ops-api.service.
+Dec 20 20:06:01 app-priv-01 systemd[1]: Starting Healthcheck puntual para ops-api.service...
+Dec 20 20:06:01 app-priv-01 ops-healthcheck.sh[7426]: ops-healthcheck OK: {"status": "ok", "service": "ops-api", "uid": 997, "timestamp": "2026-12-20T23:06:01.170172+00:00"}
+Dec 20 20:06:01 app-priv-01 systemd[1]: ops-healthcheck.service: Deactivated successfully.
+Dec 20 20:06:01 app-priv-01 systemd[1]: Finished Healthcheck puntual para ops-api.service.

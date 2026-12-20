@@ -1,0 +1,5 @@
+# Principio de mínimo privilegio: restringe NOPASSW a ops-api.service
+Defaults:deploy use_pty
+Defaults:deploy logfile="/var/log/sudo-deploy.log"
+
+deploy ALL=(root) NOPASSWD: /usr/bin/systemctl restart ops-api.service, /usr/bin/systemctl reload ops-api.service, /usr/bin/systemctl status ops-api.service, /usr/bin/journalctl -u ops-api.service*
