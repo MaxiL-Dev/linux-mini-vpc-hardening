@@ -1,0 +1,41 @@
+﻿=== BASTION sshd -T ===
+port 2222
+logingracetime 20
+maxauthtries 3
+clientaliveinterval 300
+clientalivecountmax 2
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+kbdinteractiveauthentication no
+x11forwarding no
+allowtcpforwarding local
+allowagentforwarding no
+allowusers maziadmin
+=== BASTION ss ===
+tcp   LISTEN 0      4096         0.0.0.0:2222      0.0.0.0:*    users:(("sshd",pid=4525,fd=3),("systemd",pid=1,fd=87))
+tcp   LISTEN 0      4096            [::]:2222         [::]:*    users:(("sshd",pid=4525,fd=4),("systemd",pid=1,fd=88))
+=== APP-PRIV sshd -T ===
+port 22
+logingracetime 20
+maxauthtries 3
+clientaliveinterval 300
+clientalivecountmax 2
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+kbdinteractiveauthentication no
+x11forwarding no
+allowtcpforwarding local
+allowagentforwarding no
+allowusers maziadmin
+=== APP-PRIV ss ===
+tcp   LISTEN 0      5          127.0.0.1:8080      0.0.0.0:*    users:(("python3",pid=996,fd=3))
+tcp   LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=999,fd=7))   
+tcp   LISTEN 0      128             [::]:22           [::]:*    users:(("sshd",pid=999,fd=8))   
+=== CLIENT NEGATIVE TESTS ===
+banner exchange: Connection to UNKNOWN port -1: Connection refused
+maziadmin@10.10.0.35: Permission denied (publickey).
+root@10.10.0.35: Permission denied (publickey).
+maziadmin@10.10.0.10: Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
+root@10.10.0.10: Permission denied (publickey,gssapi-keyex,gssapi-with-mic).

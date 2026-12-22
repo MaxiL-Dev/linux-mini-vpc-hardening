@@ -1,0 +1,14 @@
+﻿Host bastion-gw
+    HostName 10.10.0.35
+    User maziadmin
+    Port 2222
+    IdentityFile ~/.ssh/id_ed25519_bastion
+    IdentitiesOnly yes
+
+Host app-priv-01
+    HostName 10.10.0.10
+    User maziadmin
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519_apppriv
+    IdentitiesOnly yes
+    ProxyJump bastion-gw
