@@ -1,0 +1,14 @@
+# Reglas de auditoria - app-priv-01
+
+# 1. Archivos de identidad (usuarios, grupos y hashes de contraseñas)
+-w /etc/passwd -p wa -k passwd_changes
+-w /etc/shadow -p wa -k passwd_changes
+-w /etc/group -p wa -k passwd_changes
+-w /etc/gshadow -p wa -k passwd_changes
+
+# 2. Privilegios de administracion (sudoers y drop-ins)
+-w /etc/sudoers -p wa -k sudoers_changes
+-w /etc/sudoers.d -p wa -k sudoers_changes
+
+# 3. Datos y configuracion de la aplicacion ops-api
+-w /srv/app-data -p wa -k app_data_changes

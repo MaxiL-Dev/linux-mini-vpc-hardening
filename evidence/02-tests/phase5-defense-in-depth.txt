@@ -1,0 +1,79 @@
+﻿=== BASTION FAIL2BAN ===
+active
+enabled
+Status
+|- Number of jail:	1
+`- Jail list:	sshd
+Status for the jail: sshd
+|- Filter
+|  |- Currently failed:	0
+|  |- Total failed:	0
+|  `- Journal matches:	_SYSTEMD_UNIT=ssh.service + _COMM=sshd
+`- Actions
+   |- Currently banned:	0
+   |- Total banned:	1
+   `- Banned IP list:	
+These IP addresses/networks are ignored:
+|- 127.0.0.0/8
+|- 10.10.0.33
+`- ::1
+=== BASTION APPARMOR ===
+apparmor module is loaded.
+186 profiles are loaded.
+110 profiles are in enforce mode.
+   /snap/snapd/27710/usr/lib/snapd/snap-confine
+   /usr/bin/man
+=== APP-PRIV AUDITD ===
+active
+-w /etc/passwd -p wa -k passwd_changes
+-w /etc/shadow -p wa -k passwd_changes
+-w /etc/group -p wa -k passwd_changes
+-w /etc/gshadow -p wa -k passwd_changes
+-w /etc/sudoers -p wa -k sudoers_changes
+-w /etc/sudoers.d -p wa -k sudoers_changes
+-w /srv/app-data -p wa -k app_data_changes
+=== APP-PRIV AUSEARCH (app_data_changes) ===
+type=CWD msg=audit(12/22/2026 22:55:07.601:423) : cwd=/ 
+type=SYSCALL msg=audit(12/22/2026 22:55:07.601:423) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x7f0b4ad912d0 a2=O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC a3=0x1b6 items=2 ppid=1 pid=999 auid=unset uid=svc-opsapi gid=svc-opsapi euid=svc-opsapi suid=svc-opsapi fsuid=svc-opsapi egid=svc-opsapi sgid=svc-opsapi fsgid=svc-opsapi tty=(none) ses=unset comm=python3 exe=/usr/bin/python3.9 subj=system_u:system_r:unconfined_service_t:s0 key=app_data_changes 
+----
+type=PROCTITLE msg=audit(12/22/2026 23:00:07.628:426) : proctitle=/usr/bin/python3 /usr/local/bin/ops-api.py 
+type=PATH msg=audit(12/22/2026 23:00:07.628:426) : item=1 name=/srv/app-data/runtime/status.json inode=2097281 dev=fd:03 mode=file,660 ouid=svc-opsapi ogid=ops-team rdev=00:00 obj=system_u:object_r:var_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/22/2026 23:00:07.628:426) : item=0 name=/srv/app-data/runtime/ inode=2097280 dev=fd:03 mode=dir,sgid,770 ouid=svc-opsapi ogid=ops-team rdev=00:00 obj=unconfined_u:object_r:var_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/22/2026 23:00:07.628:426) : cwd=/ 
+type=SYSCALL msg=audit(12/22/2026 23:00:07.628:426) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x7f0b4ad91230 a2=O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC a3=0x1b6 items=2 ppid=1 pid=999 auid=unset uid=svc-opsapi gid=svc-opsapi euid=svc-opsapi suid=svc-opsapi fsuid=svc-opsapi egid=svc-opsapi sgid=svc-opsapi fsgid=svc-opsapi tty=(none) ses=unset comm=python3 exe=/usr/bin/python3.9 subj=system_u:system_r:unconfined_service_t:s0 key=app_data_changes 
+----
+type=PROCTITLE msg=audit(12/22/2026 23:05:07.605:429) : proctitle=/usr/bin/python3 /usr/local/bin/ops-api.py 
+type=PATH msg=audit(12/22/2026 23:05:07.605:429) : item=1 name=/srv/app-data/runtime/status.json inode=2097281 dev=fd:03 mode=file,660 ouid=svc-opsapi ogid=ops-team rdev=00:00 obj=system_u:object_r:var_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/22/2026 23:05:07.605:429) : item=0 name=/srv/app-data/runtime/ inode=2097280 dev=fd:03 mode=dir,sgid,770 ouid=svc-opsapi ogid=ops-team rdev=00:00 obj=unconfined_u:object_r:var_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/22/2026 23:05:07.605:429) : cwd=/ 
+type=SYSCALL msg=audit(12/22/2026 23:05:07.605:429) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x7f0b4ad91190 a2=O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC a3=0x1b6 items=2 ppid=1 pid=999 auid=unset uid=svc-opsapi gid=svc-opsapi euid=svc-opsapi suid=svc-opsapi fsuid=svc-opsapi egid=svc-opsapi sgid=svc-opsapi fsgid=svc-opsapi tty=(none) ses=unset comm=python3 exe=/usr/bin/python3.9 subj=system_u:system_r:unconfined_service_t:s0 key=app_data_changes 
+----
+type=PROCTITLE msg=audit(12/22/2026 23:10:05.214:446) : proctitle=/usr/bin/python3 /usr/local/bin/ops-api.py 
+type=PATH msg=audit(12/22/2026 23:10:05.214:446) : item=1 name=/srv/app-data/runtime/status.json inode=2097281 dev=fd:03 mode=file,660 ouid=svc-opsapi ogid=ops-team rdev=00:00 obj=system_u:object_r:var_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/22/2026 23:10:05.214:446) : item=0 name=/srv/app-data/runtime/ inode=2097280 dev=fd:03 mode=dir,sgid,770 ouid=svc-opsapi ogid=ops-team rdev=00:00 obj=unconfined_u:object_r:var_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/22/2026 23:10:05.214:446) : cwd=/ 
+type=SYSCALL msg=audit(12/22/2026 23:10:05.214:446) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x7f0b4ad91370 a2=O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC a3=0x1b6 items=2 ppid=1 pid=999 auid=unset uid=svc-opsapi gid=svc-opsapi euid=svc-opsapi suid=svc-opsapi fsuid=svc-opsapi egid=svc-opsapi sgid=svc-opsapi fsgid=svc-opsapi tty=(none) ses=unset comm=python3 exe=/usr/bin/python3.9 subj=system_u:system_r:unconfined_service_t:s0 key=app_data_changes 
+=== APP-PRIV SELINUX ===
+SELinux status:                 enabled
+SELinuxfs mount:                /sys/fs/selinux
+SELinux root directory:         /etc/selinux
+Loaded policy name:             targeted
+Current mode:                   enforcing
+Mode from config file:          enforcing
+Policy MLS status:              enabled
+Policy deny_unknown status:     allowed
+Memory protection checking:     actual (secure)
+Max kernel policy version:      33
+SELINUX=enforcing
+system_u:system_r:unconfined_service_t:s0 svc-ops+ 999 1  0 22:00 ?        00:00:01 /usr/bin/python3 /usr/local/bin/ops-api.py
+system_u:system_r:sshd_t:s0-s0:c0.c1023 root 1000      1  0 22:00 ?        00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+system_u:system_r:sshd_t:s0-s0:c0.c1023 root 2301   1000  0 22:40 ?        00:00:00 sshd-session: maziadmin [priv]
+unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 maziadm+ 2315 2301  0 22:40 ? 00:00:01 sshd-session: maziadmin@pts/0
+drwxr-x---+ 5 root ops-team system_u:object_r:var_t:s0     49 Dec 20 17:58 /srv/app-data
+drwxr-x---+ 2 root ops-team unconfined_u:object_r:var_t:s0 22 Dec 20 18:03 /srv/app-data/config
+-rw-r-----+ 1 root ops-team unconfined_u:object_r:var_t:s0 62 Dec 20 18:03 /srv/app-data/config/app.conf
+drwxrws--T+ 2 root ops-team unconfined_u:object_r:var_t:s0  6 Dec 22 22:54 /srv/app-data/shared
+http_cache_port_t              tcp      8080, 8118, 8123, 10001-10010
+ssh_port_t                     tcp      22
+=== APP-PRIV SELINUX AVC DENIALS ===
+<no matches>
