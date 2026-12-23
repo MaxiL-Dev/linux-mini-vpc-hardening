@@ -1,0 +1,65 @@
+﻿=== BASTION SERVICES ===
+active
+inactive
+enabled
+=== BASTION SYSCTL ===
+net.ipv4.ip_forward = 1
+net.ipv4.conf.all.rp_filter = 1
+net.ipv4.conf.default.rp_filter = 1
+net.ipv4.conf.ens33.rp_filter = 1
+net.ipv4.conf.ens34.rp_filter = 1
+net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.conf.default.accept_source_route = 0
+net.ipv4.icmp_echo_ignore_broadcasts = 1
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.conf.default.accept_redirects = 0
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.default.send_redirects = 0
+net.ipv4.tcp_syncookies = 1
+kernel.randomize_va_space = 2
+=== BASTION NFTABLES COUNTERS ===
+		type filter hook input priority filter; policy drop;
+		iifname "ens33" ip saddr 10.10.0.33 tcp dport 2222 ct state new counter packets 1 bytes 52 accept
+		ip saddr @ssh_denylist counter packets 0 bytes 0 drop
+		iifname "ens33" tcp dport 2222 ct state new add @ssh_denylist { ip saddr limit rate over 10/minute burst 5 packets } counter packets 0 bytes 0 drop
+		counter packets 0 bytes 0 limit rate 5/minute burst 5 packets log prefix "nft drop IN: "
+		type filter hook forward priority filter; policy drop;
+		iifname "ens34" oifname "ens33" ip saddr 10.10.0.10 udp dport { 53, 123 } ct state new counter packets 0 bytes 0 accept
+		iifname "ens34" oifname "ens33" ip saddr 10.10.0.10 tcp dport { 53, 80, 443 } ct state new counter packets 0 bytes 0 accept
+		counter packets 0 bytes 0 limit rate 5/minute burst 5 packets log prefix "nft drop FWD: "
+		ip saddr 10.10.0.0/27 oifname "ens33" masquerade
+=== BASTION DENYLIST ===
+table inet filter {
+	set ssh_denylist {
+		type ipv4_addr
+		size 65535
+		flags dynamic,timeout
+		timeout 5m
+	}
+}
+=== BASTION KERNEL DROP LOGS ===
+=== APP-PRIV SERVICES ===
+inactive
+active
+enabled
+=== APP-PRIV SYSCTL ===
+net.ipv4.ip_forward = 0
+net.ipv4.conf.all.rp_filter = 1
+net.ipv4.conf.default.rp_filter = 1
+net.ipv4.conf.ens160.rp_filter = 1
+net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.conf.default.accept_source_route = 0
+net.ipv4.icmp_echo_ignore_broadcasts = 1
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.conf.default.accept_redirects = 0
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.default.send_redirects = 0
+net.ipv4.tcp_syncookies = 1
+kernel.randomize_va_space = 2
+=== APP-PRIV NFTABLES COUNTERS ===
+		type filter hook input priority filter; policy drop;
+		iifname "ens160" ip saddr 10.10.0.1 tcp dport 22 ct state new counter packets 1 bytes 60 accept
+		counter packets 1 bytes 313 limit rate 5/minute burst 5 packets log prefix "nft drop IN: "
+		type filter hook forward priority filter; policy drop;
+=== APP-PRIV KERNEL DROP LOGS ===
+Dec 22 22:01:02 app-priv-01 kernel: nft drop IN: IN=ens160 OUT= MAC=ff:ff:ff:ff:ff:ff:00:0c:29:1b:18:15:08:00 SRC=0.0.0.0 DST=255.255.255.255 LEN=313 TOS=0x00 PREC=0xC0 TTL=64 ID=0 PROTO=UDP SPT=68 DPT=67 LEN=293 

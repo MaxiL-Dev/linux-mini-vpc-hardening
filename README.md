@@ -25,6 +25,6 @@ flowchart LR
 - [x] **Fase 1:** Particionado GPT (`parted`), LVM (`vg_srv`, `lv_app_data`, `lv_app_logs` en XFS), montaje persistente por `UUID` en `/etc/fstab`, `journald` en disco y snapshot CoW `snap_pre_hardening`.
 - [x] **Fase 2:** `dnf-automatic` (solo seguridad), `umask 027`, RBAC y `sudoers` granular para `deploy`, permisos especiales (`SGID`/`Sticky Bit`), ACLs POSIX con herencia, `chattr +i`, servicio `ops-api.service` con sandboxing + `cgroups` (`MemoryMax`/`CPUQuota`) y `ops-healthcheck.timer`.
 - [x] **Fase 3:** Endurecimiento SSH (`ed25519`, `ProxyJump`, túneles `-L`).
-- [ ] **Fase 4:** Firewall `nftables` con `policy drop` y hardening de kernel (`sysctl`).
+- [x] **Fase 4:** Firewall `nftables` con `policy drop` y hardening de kernel (`sysctl`).
 - [ ] **Fase 5:** Detección activa y confinamiento (`fail2ban`, `auditd`, `SELinux Enforcing`) + auditoría `Before vs. After` (`lynis`) y prueba de rollback LVM.
 
