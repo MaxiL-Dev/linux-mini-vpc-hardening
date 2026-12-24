@@ -1,0 +1,12 @@
+﻿invaliduser@10.10.0.35: Permission denied (publickey).
+invaliduser@10.10.0.35: Permission denied (publickey).
+invaliduser@10.10.0.35: Permission denied (publickey).
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out
+ssh: connect to host 10.10.0.35 port 2222: Connection timed out

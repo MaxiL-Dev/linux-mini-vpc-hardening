@@ -1,0 +1,112 @@
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.592:778) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.592:778) : item=0 name=/etc/passwd inode=33717253 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.592:778) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.592:778) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x55e79297ffc0 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.594:779) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.594:779) : item=0 name=/etc/group inode=33717255 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.594:779) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.594:779) : arch=x86_64 syscall=openat success=yes exit=6 a0=AT_FDCWD a1=0x55e792980420 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.595:780) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.595:780) : item=0 name=/etc/gshadow inode=33717256 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.595:780) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.595:780) : arch=x86_64 syscall=openat success=yes exit=7 a0=AT_FDCWD a1=0x55e792980880 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.603:781) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.603:781) : item=0 name=/etc/shadow inode=33717254 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.603:781) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.603:781) : arch=x86_64 syscall=openat success=yes exit=10 a0=AT_FDCWD a1=0x55e79297fb60 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.616:784) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.616:784) : item=4 name=/etc/passwd inode=33853180 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.616:784) : item=3 name=/etc/passwd inode=33717253 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.616:784) : item=2 name=/etc/passwd+ inode=33853180 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.616:784) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.616:784) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.616:784) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.616:784) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffc3d61d410 a1=0x55e79297ffc0 a2=0x7ffc3d61d380 a3=0x100 items=5 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.619:785) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.619:785) : item=4 name=/etc/shadow inode=33717253 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.619:785) : item=3 name=/etc/shadow inode=33717254 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.619:785) : item=2 name=/etc/shadow+ inode=33717253 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.619:785) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.619:785) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.619:785) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.619:785) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffc3d61d410 a1=0x55e79297fb60 a2=0x7ffc3d61d380 a3=0x100 items=5 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.624:786) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.624:786) : item=4 name=/etc/group inode=33717254 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.624:786) : item=3 name=/etc/group inode=33717255 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.624:786) : item=2 name=/etc/group+ inode=33717254 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.624:786) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.624:786) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.624:786) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.624:786) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffc3d61d3f0 a1=0x55e792980420 a2=0x7ffc3d61d360 a3=0x100 items=5 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.627:787) : proctitle=useradd --no-create-home --shell /usr/sbin/nologin audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.627:787) : item=4 name=/etc/gshadow inode=33717255 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.627:787) : item=3 name=/etc/gshadow inode=33717256 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.627:787) : item=2 name=/etc/gshadow+ inode=33717255 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.627:787) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.627:787) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.627:787) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.627:787) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffc3d61d3f0 a1=0x55e792980880 a2=0x7ffc3d61d360 a3=0x100 items=5 ppid=2886 pid=2887 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=useradd exe=/usr/sbin/useradd subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.810:794) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.810:794) : item=0 name=/etc/passwd inode=33853180 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.810:794) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.810:794) : arch=x86_64 syscall=openat success=yes exit=5 a0=AT_FDCWD a1=0x559671f8a8a0 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.811:795) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.811:795) : item=0 name=/etc/shadow inode=33717253 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.811:795) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.811:795) : arch=x86_64 syscall=openat success=yes exit=6 a0=AT_FDCWD a1=0x559671f8b160 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.812:796) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.812:796) : item=0 name=/etc/group inode=33717254 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.812:796) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.812:796) : arch=x86_64 syscall=openat success=yes exit=7 a0=AT_FDCWD a1=0x559671f8ad00 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.813:797) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.813:797) : item=0 name=/etc/gshadow inode=33717255 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.813:797) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.813:797) : arch=x86_64 syscall=openat success=yes exit=8 a0=AT_FDCWD a1=0x559671f8b5c0 a2=O_RDWR|O_NOCTTY|O_NONBLOCK|O_NOFOLLOW a3=0x0 items=1 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.843:801) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.843:801) : item=4 name=/etc/passwd inode=33853181 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.843:801) : item=3 name=/etc/passwd inode=33853180 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.843:801) : item=2 name=/etc/passwd+ inode=33853181 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.843:801) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.843:801) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.843:801) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.843:801) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffebef85060 a1=0x559671f8a8a0 a2=0x7ffebef84fd0 a3=0x100 items=5 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.846:802) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.846:802) : item=4 name=/etc/shadow inode=33687018 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.846:802) : item=3 name=/etc/shadow inode=33717253 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.846:802) : item=2 name=/etc/shadow+ inode=33687018 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.846:802) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.846:802) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.846:802) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.846:802) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffebef85060 a1=0x559671f8b160 a2=0x7ffebef84fd0 a3=0x100 items=5 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.848:803) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.848:803) : item=4 name=/etc/group inode=33687482 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.848:803) : item=3 name=/etc/group inode=33717254 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.848:803) : item=2 name=/etc/group+ inode=33687482 dev=fd:00 mode=file,644 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.848:803) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.848:803) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.848:803) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.848:803) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffebef85060 a1=0x559671f8ad00 a2=0x7ffebef84fd0 a3=0x100 items=5 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 
+----
+type=PROCTITLE msg=audit(12/23/2026 00:34:29.851:804) : proctitle=userdel audit_test_tmp 
+type=PATH msg=audit(12/23/2026 00:34:29.851:804) : item=4 name=/etc/gshadow inode=33717253 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=CREATE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.851:804) : item=3 name=/etc/gshadow inode=33717255 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.851:804) : item=2 name=/etc/gshadow+ inode=33717253 dev=fd:00 mode=file,000 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.851:804) : item=1 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/23/2026 00:34:29.851:804) : item=0 name=/etc/ inode=33685633 dev=fd:00 mode=dir,755 ouid=root ogid=root rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/23/2026 00:34:29.851:804) : cwd=/home/maziadmin 
+type=SYSCALL msg=audit(12/23/2026 00:34:29.851:804) : arch=x86_64 syscall=rename success=yes exit=0 a0=0x7ffebef85060 a1=0x559671f8b5c0 a2=0x7ffebef84fd0 a3=0x100 items=5 ppid=2896 pid=2897 auid=maziadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=16 comm=userdel exe=/usr/sbin/userdel subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=passwd_changes 

@@ -1,0 +1,7 @@
+-w /etc/passwd -p wa -k passwd_changes
+-w /etc/shadow -p wa -k passwd_changes
+-w /etc/group -p wa -k passwd_changes
+-w /etc/gshadow -p wa -k passwd_changes
+-w /etc/sudoers -p wa -k sudoers_changes
+-w /etc/sudoers.d -p wa -k sudoers_changes
+-w /srv/app-data -p wa -k app_data_changes

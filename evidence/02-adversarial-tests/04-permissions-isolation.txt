@@ -1,0 +1,18 @@
+=== 1. sudoers granular de deploy ===
+● ops-api.service - Internal Ops API Service (Hardened Mini-VPC Workload)
+     Loaded: loaded (/etc/systemd/system/ops-api.service; enabled; preset: disabled)
+    Drop-In: /etc/systemd/system/ops-api.service.d
+sudo: a password is required
+sudo: a password is required
+=== 2. ACL POSIX de auditor01 ===
+[server]
+bind = 127.0.0.1
+port = 8080
+env = hardened-lab-priv
+touch: cannot touch '/srv/app-data/shared/audit_tamper.txt': Permission denied
+=== 3. SGID + Sticky Bit en /srv/app-data/shared ===
+-rw-rw----+ 1 root ops-team 0 Dec 23 00:36 /srv/app-data/shared/root_file.txt
+rm: cannot remove '/srv/app-data/shared/root_file.txt': Operation not permitted
+=== 4. Inmutabilidad chattr +i en app.conf ===
+----i----------------- /srv/app-data/config/app.conf
+sh: line 1: /srv/app-data/config/app.conf: Operation not permitted

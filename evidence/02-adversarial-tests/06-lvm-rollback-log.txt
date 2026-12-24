@@ -1,0 +1,2 @@
+  Merging of volume vg_srv/snap_test_rollback started.
+  vg_srv/lv_app_data: Merged: 100.00%

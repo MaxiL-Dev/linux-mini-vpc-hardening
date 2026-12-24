@@ -1,0 +1,9 @@
+﻿
+ComputerName RemotePort TcpTestSucceeded
+------------ ---------- ----------------
+10.10.0.35           22            False
+10.10.0.35         8080            False
+10.10.0.35         2222             True
+
+
+

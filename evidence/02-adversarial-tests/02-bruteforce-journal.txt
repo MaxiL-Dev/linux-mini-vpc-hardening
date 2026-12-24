@@ -1,0 +1,15 @@
+Dec 23 03:25:29 bastion-gw sshd-session[4914]: Accepted publickey for maziadmin from 10.10.0.33 port 54784 ssh2: ED25519 SHA256:6mcTz9SOJ8/4hVCxVvnpNVKBe2lbkVpAQWK4r2AbT74
+Dec 23 03:25:29 bastion-gw sshd-session[4914]: pam_unix(sshd:session): session opened for user maziadmin(uid=1000) by maziadmin(uid=0)
+Dec 23 03:27:20 bastion-gw sshd-session[5076]: Invalid user invaliduser from 10.10.0.40 port 55074
+Dec 23 03:27:20 bastion-gw sshd-session[5076]: Connection reset by invalid user invaliduser 10.10.0.40 port 55074 [preauth]
+Dec 23 03:27:20 bastion-gw sshd-session[5078]: Invalid user invaliduser from 10.10.0.40 port 55075
+Dec 23 03:27:20 bastion-gw sshd-session[5078]: Connection reset by invalid user invaliduser 10.10.0.40 port 55075 [preauth]
+Dec 23 03:27:20 bastion-gw sshd-session[5080]: Invalid user invaliduser from 10.10.0.40 port 55076
+Dec 23 03:27:20 bastion-gw sshd-session[5080]: Connection reset by invalid user invaliduser 10.10.0.40 port 55076 [preauth]
+Dec 23 03:29:18 bastion-gw systemd[1]: Stopping fail2ban.service - Fail2Ban Service...
+Dec 23 03:29:19 bastion-gw fail2ban-client[5175]: Shutdown successful
+Dec 23 03:29:19 bastion-gw systemd[1]: fail2ban.service: Deactivated successfully.
+Dec 23 03:29:19 bastion-gw systemd[1]: Stopped fail2ban.service - Fail2Ban Service.
+Dec 23 03:29:19 bastion-gw systemd[1]: fail2ban.service: Consumed 16.910s CPU time over 1h 38min 50.272s wall clock time, 35.8M memory peak.
+Dec 23 03:29:19 bastion-gw systemd[1]: Started fail2ban.service - Fail2Ban Service.
+Dec 23 03:29:19 bastion-gw fail2ban-server[5206]: Server ready

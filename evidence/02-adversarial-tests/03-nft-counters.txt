@@ -1,0 +1,7 @@
+		iifname "ens33" ip saddr 10.10.0.33 tcp dport 2222 ct state new counter packets 23 bytes 1196 accept # handle 10
+		ip saddr @ssh_denylist counter packets 0 bytes 0 drop # handle 11
+		iifname "ens33" tcp dport 2222 ct state new add @ssh_denylist { ip saddr limit rate over 10/minute burst 5 packets } counter packets 0 bytes 0 drop # handle 12
+		counter packets 65 bytes 4550 limit rate 5/minute burst 5 packets log prefix "nft drop IN: " # handle 13
+		iifname "ens34" oifname "ens33" ip saddr 10.10.0.10 udp dport { 53, 123 } ct state new counter packets 0 bytes 0 accept # handle 17
+		iifname "ens34" oifname "ens33" ip saddr 10.10.0.10 tcp dport { 53, 80, 443 } ct state new counter packets 0 bytes 0 accept # handle 19
+		counter packets 0 bytes 0 limit rate 5/minute burst 5 packets log prefix "nft drop FWD: " # handle 21

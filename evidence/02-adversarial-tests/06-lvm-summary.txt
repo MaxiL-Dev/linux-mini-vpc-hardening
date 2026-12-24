@@ -1,0 +1,8 @@
+=== LVS POST-ROLLBACK ===
+  LV                 VG     Origin      LSize Data% 
+  lv_app_data        vg_srv             4.00g       
+  lv_app_logs        vg_srv             2.00g       
+  snap_pre_hardening vg_srv lv_app_data 1.00g 0.25  
+=== LYNIS SUMMARY ===
+2026-12-24 20:19:38 Hardening index : [71] [##############      ]
+2026-12-24 20:19:40 Tests performed:     244
