@@ -1,0 +1,746 @@
+
+[ Lynis 3.1.7 ]
+
+################################################################################
+  Lynis comes with ABSOLUTELY NO WARRANTY. This is free software, and you are
+  welcome to redistribute it under the terms of the GNU General Public License.
+  See the LICENSE file for details about using this software.
+
+  2007-2025, CISOfy - https://cisofy.com/lynis/
+  Enterprise support available (compliance, plugins, interface and tools)
+################################################################################
+
+
+[+] Initializing program
+------------------------------------
+[2C- Detecting OS... [41C [ DONE ]
+[2C- Checking profiles...[37C [ DONE ]
+[2C- Detecting language and localization[22C [ es ]
+
+  ---------------------------------------------------
+  Program version:           3.1.7
+  Operating system:          Linux
+  Operating system name:     Rocky Linux
+  Operating system version:  9.9
+  End-of-life:               NO
+  Kernel version:            5.14.0
+  Hardware platform:         x86_64
+  Hostname:                  app-priv-01
+  ---------------------------------------------------
+  Profiles:                  /etc/lynis/default.prf
+  Log file:                  /var/log/lynis.log
+  Report file:               /var/log/lynis-report.dat
+  Report version:            1.0
+  Plugin directory:          /usr/share/lynis/plugins
+  ---------------------------------------------------
+  Auditor:                   [Not Specified]
+  Language:                  es
+  Test category:             all
+  Test group:                all
+  ---------------------------------------------------
+[2C- Program update status... [32C [ OMITIDO ]
+
+      ===============================================================================
+        Lynis might be outdated
+      ===============================================================================
+
+        Current version is more than 6 months old
+        This version might be Please check if there is a more recent version available.
+
+        Please check if there is a more recent version available.
+
+        Download locations:
+
+        Packages (DEB/RPM) -  https://packages.cisofy.com/
+        Website (TAR)      -  https://cisofy.com/downloads/
+        GitHub             -  https://github.com/CISOfy/lynis
+
+      ===============================================================================
+
+
+[+] Herramientas del sistema
+------------------------------------
+[2C- Scanning available tools...[30C
+[2C- Checking system binaries...[30C
+
+[+] Plugins (fase 1)
+------------------------------------
+[0CNota: los plugins contienen pruebas más extensivas y toman más tiempo[0C
+[0C [0C
+[2C- Plugins activados[40C [ NINGUNO ]
+
+[+] Arranque y servicios
+------------------------------------
+[2C- Service Manager[42C [ systemd ]
+[2C- Checking UEFI boot[39C [ HABILITADO ]
+[2C- Checking Secure Boot[37C [ DESHABILITADO ]
+[2C- Checking presence GRUB2[34C [ ENCONTRADO ]
+[4C- Checking for password protection[23C [ OK ]
+[2C- Check running services (systemctl)[23C [ HECHO ]
+[8CResult: found 14 running services[20C
+[2C- Check enabled services at boot (systemctl)[15C [ HECHO ]
+[8CResult: found 23 enabled services[20C
+[2C- Check startup files (permissions)[24C [ OK ]
+[2C- Running 'systemd-analyze security'[23C
+[6CUnit name (exposure value) and predicate[15C
+[6C--------------------------------[23C
+[4C- NetworkManager.service (value=7.8)[21C [ EXPUESTO ]
+[4C- auditd.service (value=9.4)[29C [ INSEGURO ]
+[4C- chronyd.service (value=3.9)[28C [ PROTEGIDO ]
+[4C- crond.service (value=9.6)[30C [ INSEGURO ]
+[4C- dbus-broker.service (value=8.7)[24C [ EXPUESTO ]
+[4C- dm-event.service (value=9.5)[27C [ INSEGURO ]
+[4C- emergency.service (value=9.5)[26C [ INSEGURO ]
+[4C- firewalld.service (value=9.6)[26C [ INSEGURO ]
+[4C- getty@tty1.service (value=9.6)[25C [ INSEGURO ]
+[4C- irqbalance.service (value=1.6)[25C [ PROTEGIDO ]
+[4C- lvm2-lvmpolld.service (value=9.5)[22C [ INSEGURO ]
+[4C- rc-local.service (value=9.6)[27C [ INSEGURO ]
+[4C- rescue.service (value=9.5)[29C [ INSEGURO ]
+[4C- rsyslog.service (value=5.8)[28C [ MEDIO ]
+[4C- sshd.service (value=9.6)[31C [ INSEGURO ]
+[4C- sssd-kcm.service (value=7.7)[27C [ EXPUESTO ]
+[4C- sssd.service (value=8.3)[31C [ EXPUESTO ]
+[4C- systemd-ask-password-console.service (value=9.4)[7C [ INSEGURO ]
+[4C- systemd-ask-password-wall.service (value=9.4)[10C [ INSEGURO ]
+[4C- systemd-initctl.service (value=9.4)[20C [ INSEGURO ]
+[4C- systemd-journald.service (value=4.3)[19C [ PROTEGIDO ]
+[4C- systemd-logind.service (value=2.8)[21C [ PROTEGIDO ]
+[4C- systemd-rfkill.service (value=9.4)[21C [ INSEGURO ]
+[4C- systemd-udevd.service (value=6.9)[22C [ MEDIO ]
+[4C- user@1000.service (value=9.4)[26C [ INSEGURO ]
+
+[+] Kernel
+------------------------------------
+[2C- Checking default runlevel[32C [ runlevel 3 ]
+[2C- Checking CPU support (NX/PAE)[28C
+[4CCPU support: PAE and/or NoeXecute supported[14C [ ENCONTRADO ]
+[2C- Checking kernel version and release[22C [ HECHO ]
+[2C- Checking kernel type[37C [ HECHO ]
+[2C- Checking loaded kernel modules[27C [ HECHO ]
+[6CFound 76 active modules[32C
+[2C- Checking Linux kernel configuration file[17C [ ENCONTRADO ]
+[2C- Checking default I/O kernel scheduler[20C [ NO ENCONTRADO ]
+[2C- Checking core dumps configuration[24C
+[4C- configuration in systemd conf files[20C [ POR DEFECTO ]
+[4C- configuration in /etc/profile[26C [ POR DEFECTO ]
+[4C- 'hard' configuration in /etc/security/limits.conf[6C [ POR DEFECTO ]
+[4C- 'soft' configuration in /etc/security/limits.conf[6C [ POR DEFECTO ]
+[4C- Checking setuid core dumps configuration[15C [ PROTEGIDO ]
+[2C- Check if reboot is needed[32C [ NO ]
+
+[+] Memoria y procesos
+------------------------------------
+[2C- Checking /proc/meminfo[35C [ ENCONTRADO ]
+[2C- Searching for dead/zombie processes[22C [ NO ENCONTRADO ]
+[2C- Searching for IO waiting processes[23C [ NO ENCONTRADO ]
+[2C- Search prelink tooling[35C [ NO ENCONTRADO ]
+
+[+] Usuarios, grupos y autenticación
+------------------------------------
+[2C- Administrator accounts[35C [ OK ]
+[2C- Unique UIDs[46C [ OK ]
+[2C- Consistency of group files (grpck)[23C [ OK ]
+[2C- Unique group IDs[41C [ OK ]
+[2C- Unique group names[39C [ OK ]
+[2C- Password file consistency[32C [ OK ]
+[2C- Password hashing methods[33C [ SUGERENCIA ]
+[2C- Password hashing rounds (minimum)[24C [ CONFIGURED ]
+[2C- Query system users (non daemons)[25C [ HECHO ]
+[2C- NIS+ authentication support[30C [ NO HABILITADO ]
+[2C- NIS authentication support[31C [ NO HABILITADO ]
+[2C- Sudoers file(s)[42C [ ENCONTRADO ]
+[4C- Permissions for directory: /etc/sudoers.d[14C [ OK ]
+[4C- Permissions for: /etc/sudoers[26C [ OK ]
+[2C- PAM password strength tools[30C [ OK ]
+[2C- PAM configuration file (pam.conf)[24C [ NO ENCONTRADO ]
+[2C- PAM configuration files (pam.d)[26C [ ENCONTRADO ]
+[2C- PAM modules[46C [ ENCONTRADO ]
+[2C- LDAP module in PAM[39C [ NO ENCONTRADO ]
+[2C- Accounts without expire date[29C [ SUGERENCIA ]
+[2C- Accounts without password[32C [ OK ]
+[2C- Locked accounts[42C [ OK ]
+[2C- Checking user password aging (minimum)[19C [ DESHABILITADO ]
+[2C- User password aging (maximum)[28C [ DESHABILITADO ]
+[2C- Checking expired passwords[31C [ OK ]
+[2C- Checking Linux single user mode authentication[11C [ OK ]
+[2C- Determining default umask[32C
+[4C- umask (/etc/profile)[35C [ NO ENCONTRADO ]
+[4C- umask (/etc/login.defs)[32C [ SUGERENCIA ]
+[2C- LDAP authentication support[30C [ NO HABILITADO ]
+[2C- Logging failed login attempts[28C [ DESHABILITADO ]
+
+[+] Kerberos
+------------------------------------
+[2C- Check for Kerberos KDC and principals[20C [ NO ENCONTRADO ]
+
+[+] Shells
+------------------------------------
+[2C- Checking shells from /etc/shells[25C
+[4CResult: found 4 shells (valid shells: 4).[16C
+[4C- Session timeout settings/tools[25C [ NINGUNO ]
+[2C- Checking default umask values[28C
+[4C- Checking default umask in /etc/bashrc[18C [ DÉBIL ]
+[4C- Checking default umask in /etc/csh.cshrc[15C [ DÉBIL ]
+[4C- Checking default umask in /etc/profile[17C [ NINGUNO ]
+
+[+] Sistemas de ficheros
+------------------------------------
+[2C- Checking mount points[36C
+[4C- Checking /home mount point[29C [ SUGERENCIA ]
+[4C- Checking /tmp mount point[30C [ SUGERENCIA ]
+[4C- Checking /var mount point[30C [ SUGERENCIA ]
+[2C- Checking LVM volume groups[31C [ ENCONTRADO ]
+[4C- Checking LVM volumes[35C [ ENCONTRADO ]
+[2C- Query swap partitions (fstab)[28C [ OK ]
+[2C- Testing swap partitions[34C [ OK ]
+[2C- Testing /proc mount (hidepid)[28C [ SUGERENCIA ]
+[2C- Checking for old files in /tmp[27C [ OK ]
+[2C- Checking /tmp sticky bit[33C [ OK ]
+[2C- Checking /var/tmp sticky bit[29C [ OK ]
+[2C- ACL support root file system[29C [ HABILITADO ]
+[2C- Mount options of /[39C [ OK ]
+[2C- Mount options of /boot[35C [ POR DEFECTO ]
+[2C- Mount options of /dev[36C [ PARCIALMENTE BASTIONADO ]
+[2C- Mount options of /dev/shm[32C [ PARCIALMENTE BASTIONADO ]
+[2C- Mount options of /run[36C [ BASTIONADO ]
+[2C- Total without nodev:8 noexec:9 nosuid:5 ro or noexec (W^X): 9 of total 27[0C
+[2C- Disable kernel support of some filesystems[15C
+
+[+] Dispositivos USB
+------------------------------------
+[2C- Checking usb-storage driver (modprobe config)[12C [ NO DESHABILITADO ]
+[2C- Checking USB devices authorization[23C [ HABILITADO ]
+[2C- Checking USBGuard[40C [ NO ENCONTRADO ]
+
+[+] Almacenamiento
+------------------------------------
+[2C- Checking firewire ohci driver (modprobe config)[10C [ NO DESHABILITADO ]
+
+[+] NFS
+------------------------------------
+[2C- Check running NFS daemon[33C [ NO ENCONTRADO ]
+
+[+] Servicios de nombres
+------------------------------------
+[2C- Searching DNS domain name[32C [ DESCONOCIDO ]
+[2C- Checking /etc/hosts[38C
+[4C- Duplicate entries in hosts file[24C [ NINGUNO ]
+[4C- Presence of configured hostname in /etc/hosts[10C [ NO ENCONTRADO ]
+[4C- Hostname mapped to localhost[27C [ NO ENCONTRADO ]
+[4C- Localhost mapping to IP address[24C [ OK ]
+
+[+] Puertos y paquetes
+------------------------------------
+[2C- Searching package managers[31C
+[4C- Searching DNF package manager[26C [ ENCONTRADO ]
+[6C- Querying DNF package manager[25C
+[2C- Using DNF to find vulnerable packages[20C [ NINGUNO ]
+[2C- Checking package audit tool[30C [ INSTALADO ]
+[4CFound: dnf[47C
+
+[+] Conectividad
+------------------------------------
+[2C- Checking IPv6 configuration[30C [ HABILITADO ]
+[6CConfiguration method[35C [ AUTO ]
+[6CIPv6 only[46C [ NO ]
+[2C- Checking configured nameservers[26C
+[4C- Testing nameservers[36C
+[6CNameserver: 1.1.1.1[36C [ OMITIDO ]
+[4C- Minimal of 2 responsive nameservers[20C [ OMITIDO ]
+[2C- Getting listening ports (TCP/UDP)[24C [ HECHO ]
+[2C- Checking promiscuous interfaces[26C [ OK ]
+[2C- Checking status DHCP client[30C [ SIN ACTIVAR ]
+[2C- Checking for ARP monitoring software[21C [ NO ENCONTRADO ]
+[2C- Uncommon network protocols[31C [ 0 ]
+
+[+] Impresoras y spools
+------------------------------------
+[2C- Checking cups daemon[37C [ NO ENCONTRADO ]
+[2C- Checking lp daemon[39C [ NO ESTÁ CORRIENDO ]
+
+[+] Software: correo electrónico y mensajería
+------------------------------------
+
+[+] Software: firewalls
+------------------------------------
+[2C- Checking iptables kernel module[26C [ NO ENCONTRADO ]
+[2C- Checking host based firewall[29C [ ACTIVO ]
+
+[+] Software: servidor web
+------------------------------------
+[2C- Checking Apache[42C [ NO ENCONTRADO ]
+[2C- Checking nginx[43C [ NO ENCONTRADO ]
+
+[+] Soporte SSH
+------------------------------------
+[2C- Checking running SSH daemon[30C [ ENCONTRADO ]
+[4C- Searching SSH configuration[28C [ ENCONTRADO ]
+[4C- OpenSSH option: AllowTcpForwarding[21C [ SUGERENCIA ]
+[4C- OpenSSH option: ClientAliveCountMax[20C [ SUGERENCIA ]
+[4C- OpenSSH option: ClientAliveInterval[20C [ OK ]
+[4C- OpenSSH option: FingerprintHash[24C [ OK ]
+[4C- OpenSSH option: GatewayPorts[27C [ OK ]
+[4C- OpenSSH option: IgnoreRhosts[27C [ OK ]
+[4C- OpenSSH option: LoginGraceTime[25C [ OK ]
+[4C- OpenSSH option: LogLevel[31C [ SUGERENCIA ]
+[4C- OpenSSH option: MaxAuthTries[27C [ SUGERENCIA ]
+[4C- OpenSSH option: MaxSessions[28C [ SUGERENCIA ]
+[4C- OpenSSH option: PermitRootLogin[24C [ OK ]
+[4C- OpenSSH option: PermitUserEnvironment[18C [ OK ]
+[4C- OpenSSH option: PermitTunnel[27C [ OK ]
+[4C- OpenSSH option: Port[35C [ SUGERENCIA ]
+[4C- OpenSSH option: PrintLastLog[27C [ OK ]
+[4C- OpenSSH option: StrictModes[28C [ OK ]
+[4C- OpenSSH option: TCPKeepAlive[27C [ SUGERENCIA ]
+[4C- OpenSSH option: UseDNS[33C [ OK ]
+[4C- OpenSSH option: X11Forwarding[26C [ SUGERENCIA ]
+[4C- OpenSSH option: AllowAgentForwarding[19C [ SUGERENCIA ]
+[4C- OpenSSH option: AllowUsers[29C [ NO ENCONTRADO ]
+[4C- OpenSSH option: AllowGroups[28C [ NO ENCONTRADO ]
+
+[+] Soporte SNMP
+------------------------------------
+[2C- Checking running SNMP daemon[29C [ NO ENCONTRADO ]
+
+[+] Bases de datos
+------------------------------------
+[4CNo database engines found[32C
+
+[+] Servicios LDAP
+------------------------------------
+[2C- Checking OpenLDAP instance[31C [ NO ENCONTRADO ]
+
+[+] PHP
+------------------------------------
+[2C- Checking PHP[45C [ NO ENCONTRADO ]
+
+[+] Soporte Squid
+------------------------------------
+[2C- Checking running Squid daemon[28C [ NO ENCONTRADO ]
+
+[+] Logging y ficheros
+------------------------------------
+[2C- Checking for a running log daemon[24C [ OK ]
+[4C- Checking Syslog-NG status[30C [ NO ENCONTRADO ]
+[4C- Checking systemd journal status[24C [ ENCONTRADO ]
+[4C- Checking Metalog status[32C [ NO ENCONTRADO ]
+[4C- Checking RSyslog status[32C [ ENCONTRADO ]
+[4C- Checking RFC 3195 daemon status[24C [ NO ENCONTRADO ]
+[4C- Checking minilogd instances[28C [ NO ENCONTRADO ]
+[4C- Checking wazuh-agent daemon status[21C [ NO ENCONTRADO ]
+[2C- Checking logrotate presence[30C [ OK ]
+[2C- Checking remote logging[34C [ NO HABILITADO ]
+[2C- Checking log directories (static list)[19C [ HECHO ]
+[2C- Checking open log files[34C [ OMITIDO ]
+
+[+] Servicios inseguros
+------------------------------------
+[2C- Installed inetd package[34C [ NO ENCONTRADO ]
+[2C- Installed xinetd package[33C [ OK ]
+[4C- xinetd status[42C [ SIN ACTIVAR ]
+[2C- Installed rsh client package[29C [ OK ]
+[2C- Installed rsh server package[29C [ OK ]
+[2C- Installed telnet client package[26C [ OK ]
+[2C- Installed telnet server package[26C [ NO ENCONTRADO ]
+[2C- Checking NIS client installation[25C [ OK ]
+[2C- Checking NIS server installation[25C [ OK ]
+[2C- Checking TFTP client installation[24C [ OK ]
+[2C- Checking TFTP server installation[24C [ OK ]
+
+[+] Banners e identificación
+------------------------------------
+[2C- /etc/issue[47C [ ENCONTRADO ]
+[4C- /etc/issue contents[36C [ DÉBIL ]
+[2C- /etc/issue.net[43C [ ENCONTRADO ]
+[4C- /etc/issue.net contents[32C [ DÉBIL ]
+
+[+] Tareas programadas
+------------------------------------
+[2C- Checking crontab and cronjob files[23C [ HECHO ]
+
+[+] Contabilidad
+------------------------------------
+[2C- Checking accounting information[26C [ NO ENCONTRADO ]
+[2C- Checking sysstat accounting data[25C [ NO ENCONTRADO ]
+[2C- Checking auditd[42C [ HABILITADO ]
+[4C- Checking audit rules[35C [ SUGERENCIA ]
+[4C- Checking audit configuration file[22C [ OK ]
+[4C- Checking auditd log file[31C [ ENCONTRADO ]
+
+[+] Tiempo y sincronización
+------------------------------------
+[2C- NTP daemon found: chronyd[32C [ ENCONTRADO ]
+[2C- Checking for a running NTP daemon or client[14C [ OK ]
+
+[+] Criptografía
+------------------------------------
+[2C- Checking for expired SSL certificates [0/127][12C [ NINGUNO ]
+[2C- Kernel entropy is sufficient[29C [ SÍ ]
+[2C- HW RNG & rngd[44C [ NO ]
+[2C- SW prng[50C [ NO ]
+[2CMOR-bit set[48C [ NO ]
+
+[+] Virtualización
+------------------------------------
+
+[+] Contenedores
+------------------------------------
+
+[+] Frameworks de seguridad
+------------------------------------
+[2C- Checking presence AppArmor[31C [ NO ENCONTRADO ]
+[2C- Checking presence SELinux[32C [ ENCONTRADO ]
+[4C- Checking SELinux status[32C [ HABILITADO ]
+[6C- Checking current mode and config file[16C [ OK ]
+[8CCurrent SELinux mode: enforcing[22C
+[8CFound 12 unconfined and 0 initrc_t processes[9C
+[2C- Checking presence TOMOYO Linux[27C [ NO ENCONTRADO ]
+[2C- Checking presence grsecurity[29C [ NO ENCONTRADO ]
+[2C- Checking for implemented MAC framework[19C [ OK ]
+
+[+] Software: integridad de ficheros
+------------------------------------
+[2C- Checking file integrity tools[28C
+[2C- IMA/EVM (status)[41C [ HABILITADO ]
+[2C- Checking presence integrity tool[25C [ ENCONTRADO ]
+
+[+] Software: Herramientas del sistema
+------------------------------------
+[2C- Checking automation tooling[30C
+[2C- Automation tooling[39C [ NO ENCONTRADO ]
+[2C- Checking for IDS/IPS tooling[29C [ NINGUNO ]
+
+[+] Software: Malware
+------------------------------------
+[2C- Malware software components[30C [ NO ENCONTRADO ]
+
+[+] Permisos de ficheros
+------------------------------------
+[2C- Starting file permissions check[26C
+[4CFile: /boot/grub2/grub.cfg[31C [ OK ]
+[4CFile: /etc/cron.deny[37C [ SUGERENCIA ]
+[4CFile: /etc/crontab[39C [ SUGERENCIA ]
+[4CFile: /etc/group[41C [ OK ]
+[4CFile: /etc/group-[40C [ OK ]
+[4CFile: /etc/issue[41C [ OK ]
+[4CFile: /etc/issue.net[37C [ OK ]
+[4CFile: /etc/motd[42C [ OK ]
+[4CFile: /etc/passwd[40C [ OK ]
+[4CFile: /etc/passwd-[39C [ OK ]
+[4CFile: /etc/ssh/sshd_config[31C [ OK ]
+[4CDirectory: /root/.ssh[36C [ OK ]
+[4CDirectory: /etc/cron.d[35C [ SUGERENCIA ]
+[4CDirectory: /etc/cron.daily[31C [ SUGERENCIA ]
+[4CDirectory: /etc/cron.hourly[30C [ SUGERENCIA ]
+[4CDirectory: /etc/cron.weekly[30C [ SUGERENCIA ]
+[4CDirectory: /etc/cron.monthly[29C [ SUGERENCIA ]
+
+[+] Directorios de inicio
+------------------------------------
+[2C- Permissions of home directories[26C [ OK ]
+[2C- Ownership of home directories[28C [ OK ]
+[2C- Checking shell history files[29C [ OK ]
+
+[+] Bastionado del kernel
+------------------------------------
+[2C- Comparing sysctl key pairs with scan profile[13C
+[4C- dev.tty.ldisc_autoload (exp: 0)[24C [ DIFERENTE ]
+[4C- fs.protected_fifos (exp: 2)[28C [ DIFERENTE ]
+[4C- fs.protected_hardlinks (exp: 1)[24C [ OK ]
+[4C- fs.protected_regular (exp: 2)[26C [ DIFERENTE ]
+[4C- fs.protected_symlinks (exp: 1)[25C [ OK ]
+[4C- fs.suid_dumpable (exp: 0)[30C [ DIFERENTE ]
+[4C- kernel.core_uses_pid (exp: 1)[26C [ OK ]
+[4C- kernel.ctrl-alt-del (exp: 0)[27C [ OK ]
+[4C- kernel.dmesg_restrict (exp: 1)[25C [ DIFERENTE ]
+[4C- kernel.kptr_restrict (exp: 2)[26C [ DIFERENTE ]
+[4C- kernel.modules_disabled (exp: 1)[23C [ DIFERENTE ]
+[4C- kernel.perf_event_paranoid (exp: 2 3 4)[16C [ OK ]
+[4C- kernel.randomize_va_space (exp: 2)[21C [ OK ]
+[4C- kernel.sysrq (exp: 0)[34C [ DIFERENTE ]
+[4C- kernel.unprivileged_bpf_disabled (exp: 1)[14C [ DIFERENTE ]
+[4C- kernel.yama.ptrace_scope (exp: 1 2 3)[18C [ DIFERENTE ]
+[4C- net.core.bpf_jit_harden (exp: 2)[23C [ DIFERENTE ]
+[4C- net.ipv4.conf.all.accept_redirects (exp: 0)[12C [ DIFERENTE ]
+[4C- net.ipv4.conf.all.accept_source_route (exp: 0)[9C [ OK ]
+[4C- net.ipv4.conf.all.bootp_relay (exp: 0)[17C [ OK ]
+[4C- net.ipv4.conf.all.forwarding (exp: 0)[18C [ OK ]
+[4C- net.ipv4.conf.all.log_martians (exp: 1)[16C [ DIFERENTE ]
+[4C- net.ipv4.conf.all.mc_forwarding (exp: 0)[15C [ OK ]
+[4C- net.ipv4.conf.all.proxy_arp (exp: 0)[19C [ OK ]
+[4C- net.ipv4.conf.all.rp_filter (exp: 1)[19C [ DIFERENTE ]
+[4C- net.ipv4.conf.all.send_redirects (exp: 0)[14C [ DIFERENTE ]
+[4C- net.ipv4.conf.default.accept_redirects (exp: 0)[8C [ DIFERENTE ]
+[4C- net.ipv4.conf.default.accept_source_route (exp: 0)[5C [ OK ]
+[4C- net.ipv4.conf.default.log_martians (exp: 1)[12C [ DIFERENTE ]
+[4C- net.ipv4.icmp_echo_ignore_broadcasts (exp: 1)[10C [ OK ]
+[4C- net.ipv4.icmp_ignore_bogus_error_responses (exp: 1)[4C [ OK ]
+[4C- net.ipv4.tcp_syncookies (exp: 1)[23C [ OK ]
+[4C- net.ipv4.tcp_timestamps (exp: 0 1)[21C [ OK ]
+[4C- net.ipv6.conf.all.accept_redirects (exp: 0)[12C [ DIFERENTE ]
+[4C- net.ipv6.conf.all.accept_source_route (exp: 0)[9C [ OK ]
+[4C- net.ipv6.conf.default.accept_redirects (exp: 0)[8C [ DIFERENTE ]
+[4C- net.ipv6.conf.default.accept_source_route (exp: 0)[5C [ OK ]
+
+[+] Bastionado
+------------------------------------
+[4C- Installed compiler(s)[34C [ ENCONTRADO ]
+[4C- Installed malware scanner[30C [ NO ENCONTRADO ]
+[4C- Non-native binary formats[30C [ NO ENCONTRADO ]
+
+[+] Pruebas personalizadas
+------------------------------------
+[2C- Running custom tests... [33C [ NINGUNO ]
+
+[+] Plugins (fase 2)
+------------------------------------
+
+================================================================================
+
+  -[ Lynis 3.1.7 Results ]-
+
+  Great, no warnings
+
+  Suggestions (38):
+  ----------------------------
+  * Consider hardening system services [BOOT-5264] 
+    - Details  : Run '/usr/bin/systemd-analyze security SERVICE' for each service
+    - Related resources
+      * Article: Systemd features to secure service files: https://linux-audit.com/systemd/systemd-features-to-secure-units-and-services/
+      * Website: https://cisofy.com/lynis/controls/BOOT-5264/
+
+  * If not required, consider explicit disabling of core dump in /etc/security/limits.conf file [KRNL-5820] 
+    - Related resources
+      * Article: Understand and configure core dumps on Linux: https://linux-audit.com/software/understand-and-configure-core-dumps-work-on-linux/
+      * Website: https://cisofy.com/lynis/controls/KRNL-5820/
+
+  * Check PAM configuration, add rounds if applicable and expire passwords to encrypt with new values [AUTH-9229] 
+    - Related resources
+      * Article: Linux password security: hashing rounds: https://linux-audit.com/authentication/configure-the-minimum-password-length-on-linux-systems/
+      * Website: https://cisofy.com/lynis/controls/AUTH-9229/
+
+  * When possible set expire dates for all password protected accounts [AUTH-9282] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/AUTH-9282/
+
+  * Configure minimum password age in /etc/login.defs [AUTH-9286] 
+    - Related resources
+      * Article: Configure minimum password length for Linux systems: https://linux-audit.com/configure-the-minimum-password-length-on-linux-systems/
+      * Website: https://cisofy.com/lynis/controls/AUTH-9286/
+
+  * Configure maximum password age in /etc/login.defs [AUTH-9286] 
+    - Related resources
+      * Article: Configure minimum password length for Linux systems: https://linux-audit.com/configure-the-minimum-password-length-on-linux-systems/
+      * Website: https://cisofy.com/lynis/controls/AUTH-9286/
+
+  * Default umask in /etc/login.defs could be more strict like 027 [AUTH-9328] 
+    - Related resources
+      * Article: Set default file permissions on Linux with umask: https://linux-audit.com/filesystems/file-permissions/set-default-file-permissions-with-umask/
+      * Website: https://cisofy.com/lynis/controls/AUTH-9328/
+
+  * To decrease the impact of a full /home file system, place /home on a separate partition [FILE-6310] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/FILE-6310/
+
+  * To decrease the impact of a full /tmp file system, place /tmp on a separate partition [FILE-6310] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/FILE-6310/
+
+  * To decrease the impact of a full /var file system, place /var on a separate partition [FILE-6310] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/FILE-6310/
+
+  * Disable drivers like USB storage when not used, to prevent unauthorized storage or data theft [USB-1000] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/USB-1000/
+
+  * Disable drivers like firewire storage when not used, to prevent unauthorized storage or data theft [STRG-1846] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/STRG-1846/
+
+  * Check DNS configuration for the dns domain name [NAME-4028] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/NAME-4028/
+
+  * Add the IP name and FQDN to /etc/hosts for proper name resolving [NAME-4404] 
+    - Related resources
+      * Article: Keeping your /etc/hosts file healthy: https://linux-audit.com/is-your-etc-hosts-file-healthy/
+      * Website: https://cisofy.com/lynis/controls/NAME-4404/
+
+  * Determine if protocol 'dccp' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/NETW-3200/
+
+  * Determine if protocol 'sctp' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/NETW-3200/
+
+  * Determine if protocol 'rds' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/NETW-3200/
+
+  * Determine if protocol 'tipc' is really needed on this system [NETW-3200] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/NETW-3200/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : AllowTcpForwarding (set YES to NO)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : ClientAliveCountMax (set 3 to 2)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : LogLevel (set INFO to VERBOSE)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : MaxAuthTries (set 6 to 3)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : MaxSessions (set 10 to 2)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : Port (set 22 to )
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : TCPKeepAlive (set YES to NO)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : X11Forwarding (set YES to NO)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Consider hardening SSH configuration [SSH-7408] 
+    - Details  : AllowAgentForwarding (set YES to NO)
+    - Related resources
+      * Article: OpenSSH security and hardening: https://linux-audit.com/ssh/audit-and-harden-your-ssh-configuration/
+      * Website: https://cisofy.com/lynis/controls/SSH-7408/
+
+  * Enable logging to an external logging host for archiving purposes and additional protection [LOGG-2154] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/LOGG-2154/
+
+  * Add a legal banner to /etc/issue, to warn unauthorized users [BANN-7126] 
+    - Related resources
+      * Article: The real purpose of login banners: https://linux-audit.com/the-real-purpose-of-login-banners-on-linux/
+      * Website: https://cisofy.com/lynis/controls/BANN-7126/
+
+  * Add legal banner to /etc/issue.net, to warn unauthorized users [BANN-7130] 
+    - Related resources
+      * Article: The real purpose of login banners: https://linux-audit.com/the-real-purpose-of-login-banners-on-linux/
+      * Website: https://cisofy.com/lynis/controls/BANN-7130/
+
+  * Enable process accounting [ACCT-9622] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/ACCT-9622/
+
+  * Enable sysstat to collect accounting (no results) [ACCT-9626] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/ACCT-9626/
+
+  * Audit daemon is enabled with an empty ruleset. Disable the daemon or define rules [ACCT-9630] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/ACCT-9630/
+
+  * Determine if automation tools are present for system management [TOOL-5002] 
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/TOOL-5002/
+
+  * Consider restricting file permissions [FILE-7524] 
+    - Details  : See screen output or log file
+    - Solution : Use chmod to change file permissions
+    - Related resources
+      * Website: https://cisofy.com/lynis/controls/FILE-7524/
+
+  * One or more sysctl values differ from the scan profile and could be tweaked [KRNL-6000] 
+    - Solution : Change sysctl value or disable test (skip-test=KRNL-6000:<sysctl-key>)
+    - Related resources
+      * Article: Linux hardening with sysctl settings: https://linux-audit.com/linux-hardening-with-sysctl/
+      * Article: Overview of sysctl options and values: https://linux-audit.com/kernel/sysctl/
+      * Website: https://cisofy.com/lynis/controls/KRNL-6000/
+
+  * Harden compilers like restricting access to root user only [HRDN-7222] 
+    - Related resources
+      * Article: Why remove compilers from your system?: https://linux-audit.com/software/why-remove-compilers-from-your-system/
+      * Website: https://cisofy.com/lynis/controls/HRDN-7222/
+
+  * Harden the system by installing at least one malware scanner, to perform periodic file system scans [HRDN-7230] 
+    - Solution : Install a tool like rkhunter, chkrootkit, OSSEC, Wazuh
+    - Related resources
+      * Article: Antivirus for Linux: is it really needed?: https://linux-audit.com/malware/antivirus-for-linux-really-needed/
+      * Article: Monitoring Linux Systems for Rootkits: https://linux-audit.com/monitoring-linux-systems-for-rootkits/
+      * Website: https://cisofy.com/lynis/controls/HRDN-7230/
+
+  Follow-up:
+  ----------------------------
+  - Show details of a test (lynis show details TEST-ID)
+  - Check the logfile for all details (less /var/log/lynis.log)
+  - Read security controls texts (https://cisofy.com)
+  - Use --upload to upload data to central system (Lynis Enterprise users)
+
+================================================================================
+
+  Lynis security scan details:
+
+  Scan mode:
+  Normal [▆]  Forensics [ ]  Integration [ ]  Pentest [ ]
+
+  Lynis modules:
+  - Compliance status      [?]
+  - Security audit         [V]
+  - Vulnerability scan     [V]
+
+  Details:
+  Hardening index : 67 [#############       ]
+  Tests performed : 244
+  Plugins enabled : 0
+
+  Software components:
+  - Firewall               [V]
+  - Intrusion software     [X]
+  - Malware scanner        [X]
+
+  Files:
+  - Test and debug information      : /var/log/lynis.log
+  - Report data                     : /var/log/lynis-report.dat
+
+================================================================================
+
+  Notice: This version of Lynis is older than 6 months and might be outdated. Check the project page if a newer version is available.
+
+================================================================================
+
+  Lynis 3.1.7
+
+  Auditing, system hardening, and compliance for UNIX-based systems
+  (Linux, macOS, BSD, and others)
+
+  2007-2025, CISOfy - https://cisofy.com/lynis/
+  Enterprise support available (compliance, plugins, interface and tools)
+
+================================================================================
+
+  [TIP]: Enhance Lynis audits by adding your settings to custom.prf (see /etc/lynis/default.prf for all settings)
+

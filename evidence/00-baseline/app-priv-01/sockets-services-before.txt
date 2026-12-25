@@ -1,0 +1,61 @@
+=== OS ===
+Rocky Linux release 9.9 (Blue Onyx)
+=== SELINUX ===
+SELinux status:                 enabled
+SELinuxfs mount:                /sys/fs/selinux
+SELinux root directory:         /etc/selinux
+Loaded policy name:             targeted
+Current mode:                   enforcing
+Mode from config file:          enforcing
+Policy MLS status:              enabled
+Policy deny_unknown status:     allowed
+Memory protection checking:     actual (secure)
+Max kernel policy version:      33
+=== FIREWALLD ===
+public (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: ens160
+  sources: 
+  services: cockpit dhcpv6-client ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+=== SERVICES STATUS ===
+active
+active
+inactive
+active
+=== SOCKETS ===
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                          
+udp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*    users:(("chronyd",pid=881,fd=5))
+udp   UNCONN 0      0              [::1]:323          [::]:*    users:(("chronyd",pid=881,fd=6))
+tcp   LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=958,fd=7))   
+tcp   LISTEN 0      128             [::]:22           [::]:*    users:(("sshd",pid=958,fd=8))   
+=== RUNNING SERVICES ===
+  UNIT                      LOAD   ACTIVE SUB     DESCRIPTION
+  auditd.service            loaded active running Security Auditing Service
+  chronyd.service           loaded active running NTP client/server
+  crond.service             loaded active running Command Scheduler
+  dbus-broker.service       loaded active running D-Bus System Message Bus
+  firewalld.service         loaded active running firewalld - dynamic firewall daemon
+  getty@tty1.service        loaded active running Getty on tty1
+  irqbalance.service        loaded active running irqbalance daemon
+  NetworkManager.service    loaded active running Network Manager
+  rsyslog.service           loaded active running System Logging Service
+  sshd.service              loaded active running OpenSSH server daemon
+  systemd-hostnamed.service loaded active running Hostname Service
+  systemd-journald.service  loaded active running Journal Service
+  systemd-logind.service    loaded active running User Login Management
+  systemd-udevd.service     loaded active running Rule-based Manager for Device Events and Files
+  user@1000.service         loaded active running User Manager for UID 1000
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+15 loaded units listed.
